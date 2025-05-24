@@ -3,9 +3,9 @@
 ### Healthcare
 
 * PFE: Pfizer
-- BMY: Bristol-Myers
+* BMY: Bristol-Myers
 * JNJ: Johnson & Johnson
-- CVS: CVS
+* CVS: CVS
 * UNH: UnitedHealth
 
 ### Utilities
