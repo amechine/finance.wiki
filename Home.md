@@ -4,9 +4,9 @@
 
 Risk Management:
 
-Option with Income strategies:
-- Sell call to open
-- Sell put to open
+Selling Options for Premium Income
+- Covered Calls
+- Cash-Secured Puts
 
 
 ### Real Estate
