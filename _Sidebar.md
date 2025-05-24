@@ -1,1 +1,1 @@
-[Strategies for a Recession] (strategies-for-a-recession)
+[Strategies for a Recession](strategies-for-a-recession)
