@@ -32,5 +32,8 @@ A metric that measures the rate of change of an option's delta, which is the sen
 
 ### Theta
 
+The rate at which an option's price is expected to decrease as time passes.
 
 ### Vega
+
+A metric that measures an option's sensitivity to changes in the implied volatility of the underlying stock
