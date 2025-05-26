@@ -1,5 +1,9 @@
 ## Stock
 
+### Beta
+
+Beta is the measure of an asset’s risk in relation to the market. A stock with a beta of 1.5 means that the stock typically moves 50% more than the market in the same direction. Generally, a higher beta indicates a riskier investment—if the market rises 10%, the stock will rise by 15%, but if the market falls by 10%, the stock will fall by 15%. 
+
 ### EPS
 
 Earnings per Share
@@ -25,19 +29,16 @@ Return on Invested Capital: a profitability ratio that measures how efficiently 
 ### RSI
 
 Relative Strength Index: a momentum indicator that measures the speed and magnitude of recent price changes to assess whether an asset is overbought or oversold. 
-- from 0 to 100; > 70 :overbought; < 30 oversold
+- from 0 to 100; > 70: overbought; < 30: oversold
 
-### Beta
-
-Beta is the measure of an asset’s risk in relation to the market. A stock with a beta of 1.5 means that the stock typically moves 50% more than the market in the same direction. Generally, a higher beta indicates a riskier investment—if the market rises 10%, the stock will rise by 15%, but if the market falls by 10%, the stock will fall by 15%. 
 
 ## Futures and Options
 
 ### Delta
 
 A metric that measures how much an option's price is expected to change for every $1 change in the price of the underlying stock.
-- between 0 and 1
--
+- call: between 0 and 1
+- put: between 0 and -1
 
 
 ### Gamma
