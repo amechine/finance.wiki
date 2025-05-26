@@ -8,10 +8,24 @@ Earnings per Share
 
 Exchange-Traded Funds: a collection of stocks or bonds combined in a single fund that can be purchased and traded on major stock exchanges. Similar to mutual funds, they’re a pooled investment fund, meaning a “pool” of money is aggregated from multiple investors. 
 
+### FCF
+Free Cash Flow: A metric representing the cash a company has available after covering all its operating expenses, capital expenditures (CAPEX), and working capital needs
+
+### MACD
+Moving Average Convergence Divergence: a momentum indicator used to analyze price trends and identify potential buy and sell signals. It helps traders gauge the momentum of a stock and detect when it might be overbought or oversold. 
 
 ### P/E 
 
 Price/Earning Ratio: the ratio of a company’s share price to the company’s earnings per share. 
+
+### ROIC
+Return on Invested Capital: a profitability ratio that measures how efficiently a company uses its invested capital to generate profits
+- default value: 5%; > 10% worth consideration
+
+### RSI
+
+Relative Strength Index: a momentum indicator that measures the speed and magnitude of recent price changes to assess whether an asset is overbought or oversold. 
+- from 0 to 100; > 70 :overbought; < 30 oversold
 
 ### Beta
 
