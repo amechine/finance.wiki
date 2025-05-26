@@ -2,7 +2,10 @@
 
 ### Beta
 
-Beta is the measure of an asset’s risk in relation to the market. A stock with a beta of 1.5 means that the stock typically moves 50% more than the market in the same direction. Generally, a higher beta indicates a riskier investment—if the market rises 10%, the stock will rise by 15%, but if the market falls by 10%, the stock will fall by 15%. 
+Beta is the measure of an asset’s risk in relation to the market
+- 1: same risk as the market
+- risk (> 1): move more (x - 1)% than the market
+- stable (< 1): move less (1 - x)% than the market
 
 ### EPS
 
