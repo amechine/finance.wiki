@@ -11,15 +11,17 @@ Beta is the measure of an asset’s risk in relation to the market
 Compound Annual Growth Rate: the average rate of return on your investments over a year.  
 
 CAGR = ((EV / BV )^(1/n)) - 1. 
-where:
-EV=Ending value
-BV=Beginning value
-n=Number of years
 
-- > S&P 500
+where:
+EV: Ending value
+BV: Beginning value
+n: Number of years
+
+- should be > S&P 500
 
 ### EBITDA
 
+Earnings Before Interest, Taxes, Depreciation, and Amortization: a measure of profitability to net income which is used to assess a company's profitability and financial performance
 - Ratio < 3
 
 ### EPS
