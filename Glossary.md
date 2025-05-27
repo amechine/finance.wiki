@@ -11,16 +11,6 @@ Beta is the measure of an asset’s risk in relation to the market
 Compound Annual Growth Rate: the average rate of return on your investments over a year.  
 
 CAGR = ((EV / BV )^(1/n)) - 1. 
-CAGR=(( 
-BV
-EV
-​
- ) 
-n
-1
-​
- 
- −1)×100
 where:
 EV=Ending value
 BV=Beginning value
