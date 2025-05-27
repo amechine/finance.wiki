@@ -21,7 +21,7 @@ n: Number of years
 
 ### EBITDA
 
-Earnings Before Interest, Taxes, Depreciation, and Amortization: a measure of profitability to net income which is used to assess a company's profitability and financial performance
+Earnings Before Interest, Taxes, Depreciation, and Amortization: a measure of profitability to net income and is used to assess a company's profitability and financial performance
 - Ratio < 3
 
 ### EPS
