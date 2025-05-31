@@ -1,3 +1,10 @@
+## Recession Indicators 
+
+### Index of Consumer Sentiment
+The lower the index, the more possible the recession
+
+See [index graph](https://www.sca.isr.umich.edu/files/chicsh.pdf)
+
 ## Defensive Sectors & Stocks
 
 ### Healthcare
@@ -28,3 +35,7 @@
 * KO: Coca-Cola
 
 ### Dividend ETFs
+
+-----
+### References
+* https://www.sca.isr.umich.edu/charts.html
