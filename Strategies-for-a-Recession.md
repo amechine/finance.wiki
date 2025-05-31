@@ -5,6 +5,11 @@ The lower the index, the more possible the recession
 
 See [index graph](https://www.sca.isr.umich.edu/files/chicsh.pdf)
 
+### Current Economic Conditions Index
+The lower the index, the more possible the recession
+
+See [index graph](https://www.sca.isr.umich.edu/files/chicch.pdf)
+
 ## Defensive Sectors & Stocks
 
 ### Healthcare
