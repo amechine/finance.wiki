@@ -69,7 +69,7 @@ Relative Strength Index: a momentum indicator that measures the speed and magnit
 - from 0 to 100; > 70: overbought; < 30: oversold
 
 
-## Futures and Options
+## Options
 
 ### Delta
 
