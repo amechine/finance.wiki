@@ -1,3 +1,9 @@
+## Indicators
+
+### Indexes
+
+See [FRED Indexes](https://fred.stlouisfed.org/categories/32425)
+
 ## Options
 
 ### Downturn (Bear)
