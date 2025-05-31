@@ -3,12 +3,15 @@
 ### Indexes
 
 * Index of Consumer Sentiment
+
 The lower the index, the more possible the recession. See [index graph](https://www.sca.isr.umich.edu/files/chicsh.pdf)
 
 * Current Economic Conditions Index
+
 The lower the index, the more possible the recession. See [index graph](https://www.sca.isr.umich.edu/files/chicch.pdf)
 
 * Index of Consumer Expectations
+
 The lower the index, the more possible the recession. See [index graph](https://www.sca.isr.umich.edu/files/chiceh.pdf)
 
 ## Defensive Sectors & Stocks
