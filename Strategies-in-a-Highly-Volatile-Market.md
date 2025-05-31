@@ -15,3 +15,7 @@ Oversold or bottoming stocks
 
 Overbought or topping stocks
 - Sell call to open
+
+-----
+### References
+* https://fred.stlouisfed.org/
