@@ -70,7 +70,7 @@ Global X ETFs
 
 ### Index Funds:
 
-* [FXAIX](http://www.etf.com/fxaix): Fidelity 500 Index Fund 
+* [FXAIX](https://finance.yahoo.com/quote/FXAIX/): Fidelity 500 Index Fund 
 
 ### Other ETFs
 
