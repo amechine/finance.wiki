@@ -48,16 +48,35 @@ Index of Consumer Expectations
 
 ### Dividend ETFs
 
-J.P. Morgan ETF : Covered Call for premiums
-* [JEPI](http://www.etf.com/jepi): JPMorgan Equity Premium Income ETF focusing technology, finance, healthcare in S&P 500 
-* [JEPQ](http://www.etf.com/jepq): JPMorgan Nasdaq Equity Premium Income ETF focusing Nasdaq 100
+J.P. Morgan ETFs : covered call for premiums
+* [JEPI](http://www.etf.com/jepi): JPMorgan Equity Premium Income ETF, monthly, focusing technology, finance, healthcare in S&P 500 
+* [JEPQ](http://www.etf.com/jepq): JPMorgan Nasdaq Equity Premium Income ETF, monthly, focusing Nasdaq 100
 
-Invesco
-* [QQQ](http://www.etf.com/qqq):Invesco QQQ Trust (QQQ)
+Schwab ETFs : 
+* [SCHD](http://www.etf.com/schd): Schwab U.S. Dividend Equity ETF, quarterly, focusing consumer non-durables, health, energy sectors (o)
 
-S&P 500
-* SPY: [SPDR S&P 500 ETF Trust](http://www.etf.com/spy)
-* XYLD: [Global X S&P 500 Covered Call ETF](http://www.etf.com/xyld)
+Invesco ETFs
+* [SPHD](http://www.etf.com/sphd): Invesco S&P 500 High Div Low Vol ETF, monthly, focusing finance, utility, consumer non-durables sectors
+* [QQQ](http://www.etf.com/qqq): Invesco QQQ Trust, quarterly
+
+Vanguard ETFs
+* [VEA](http://www.etf.com/vea): Vanguard FTSE Developed Markets ETF, quarterly (i)
+* [VYM](http://www.etf.com/vym): Vanguard’s High Dividend Yield Index ETF, quarterly (o)
+* [VOO](http://www.etf.com/voo): Vanguard S&P 500 ETF, quarterly (o)
+
+PIMCO ETFs
+* [MINT](http://www.etf.com/mint): Enhanced Short Maturity Active Exchange-Traded Fund, monthly
+* [BOND](http://www.etf.com/bond): PIMCO Active Bond Exchange-Traded Fund, monthly
+
+BlackRock iShares ETFs
+* [IVV](http://www.etf.com/ivv): iShares Core S&P 500 ETF, quarterly (i)
+* [DVY](http://www.etf.com/dvy): iShares Select Dividend ETF, quarterly (o) 
+
+State Street Global Advisors ETFs
+* [SPY](http://www.etf.com/spy): SPDR S&P 500 ETF Trust, quarterly (i)
+
+Global X ETFs
+* [XYLD](http://www.etf.com/xyld): Global X S&P 500 Covered Call ETF, monthly
 
 -----
 ### References
