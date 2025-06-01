@@ -59,7 +59,7 @@ Invesco ETFs
 * [SPHD](http://www.etf.com/sphd): Invesco S&P 500 High Div Low Vol ETF, monthly, focusing finance, utility, consumer non-durables sectors
 
 Vanguard ETFs
-* [VYM](http://www.etf.com/vym): Vanguard’s High Dividend Yield Index ETF, quarterly (o)
+* [VYM](http://www.etf.com/vym): Vanguard’s High Dividend Yield Index ETF, quarterly
 
 BlackRock iShares ETFs
 * [IVV](http://www.etf.com/ivv): iShares Core S&P 500 ETF, quarterly
