@@ -12,7 +12,8 @@ Approach for investors with some time in investment research
 ### Stocks, Funds and Options
 
 Strategies:
-* 
+* [In Recession](Strategies-for-a-Recession)
+* [Voltile Market]()
 
 ### Real Estate
 
