@@ -68,7 +68,11 @@ BlackRock iShares ETFs
 Global X ETFs
 * [XYLD](http://www.etf.com/xyld): Global X S&P 500 Covered Call ETF, monthly
 
-### Others ETFs:
+### Index Funds:
+
+* [FXAIX](http://www.etf.com/fxaix): Fidelity 500 Index Fund 
+
+### Other ETFs
 
 * [SPY](http://www.etf.com/spy): SPDR S&P 500 ETF Trust, quarterly divident
 * [VOO](http://www.etf.com/voo): Vanguard S&P 500 ETF, quarterly divident
