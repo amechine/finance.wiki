@@ -83,4 +83,3 @@ Global X ETFs
 ### References
 * https://www.sca.isr.umich.edu/charts.html
 * https://www.etf.com/
-* https://www.lseg.com/en/ftse-russell/research
