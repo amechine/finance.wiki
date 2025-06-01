@@ -1,10 +1,12 @@
 ### Mutual Funds
 
-Trade at the end of the trading day, based on the fund's Net Asset Value (NAV), such as FXAIX.
+Trade at the end of the trading day, based on the fund's Net Asset Value (NAV)
+- such as FXAIX.
 
 ### ETFs
 
-Trade like stocks on exchanges with prices fluctuating throughout the day based on supply and demand, such as SPY.
+Trade like stocks on exchanges with prices fluctuating throughout the day based on supply and demand
+- such as SPY.
 
 ### Index Funds/ETFs:
 
