@@ -48,6 +48,10 @@ Index of Consumer Expectations
 
 ### Dividend ETFs
 
+* J.P. Morgan ETF
+- JEPI: [JPMorgan Equity Premium Income ETF](http://www.etf.com/jepi)
+- JEPQ: [JPMorgan Nasdaq Equity Premium Income ETF](http://www.etf.com/jepq) j
+
 -----
 ### References
 * https://www.sca.isr.umich.edu/charts.html
