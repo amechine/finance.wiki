@@ -3,7 +3,7 @@
 Risk Management:
 
 Approach for investors with no or little time in investment research
-* [Index Funds/ETFs](https://github.com/amechine/finance/wiki/Strategies-for-a-Recession#index-fundsetfs)
+* [Index Funds/ETFs](https://github.com/amechine/finance/wiki/Mutual-Funds-and-ETFs#index-fundsetfs)
 * [Divident ETFs](https://github.com/amechine/finance/wiki/Strategies-for-a-Recession#dividend-etfs)
 
 Approach for investors with some time in investment research
