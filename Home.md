@@ -13,7 +13,7 @@ Approach for investors with some time in investment research
 
 Strategies:
 * [In Recession](Strategies-for-a-Recession)
-* [Voltile Market]()
+* [Volatile Market](Strategies-in-a-Highly-Volatile-Market)
 
 ### Real Estate
 
