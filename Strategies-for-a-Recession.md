@@ -62,21 +62,21 @@ Vanguard ETFs
 * [VYM](http://www.etf.com/vym): Vanguard’s High Dividend Yield Index ETF, quarterly (o)
 
 BlackRock iShares ETFs
-* [IVV](http://www.etf.com/ivv): iShares Core S&P 500 ETF, quarterly (i)
-* [DVY](http://www.etf.com/dvy): iShares Select Dividend ETF, quarterly (o) 
-* [EMXC](https://www.etf.com/emxc): iShares MSCI Emerging Markets ex China ETF
+* [IVV](http://www.etf.com/ivv): iShares Core S&P 500 ETF, quarterly
+* [DVY](http://www.etf.com/dvy): iShares Select Dividend ETF, quarterly
 
 Global X ETFs
 * [XYLD](http://www.etf.com/xyld): Global X S&P 500 Covered Call ETF, monthly
 
 ### Others ETFs:
 
-* [SPY](http://www.etf.com/spy): SPDR S&P 500 ETF Trust, quarterly
-* [VOO](http://www.etf.com/voo): Vanguard S&P 500 ETF, quarterly
-* [QQQ](http://www.etf.com/qqq): Invesco QQQ Trust, quarterly
-* [VEA](http://www.etf.com/vea): Vanguard FTSE Developed Markets ETF, quarterly 
-* [BOND](http://www.etf.com/bond): PIMCO Active Bond Exchange-Traded Fund, monthly
-* [MINT](http://www.etf.com/mint): Enhanced Short Maturity Active Exchange-Traded Fund, monthly
+* [SPY](http://www.etf.com/spy): SPDR S&P 500 ETF Trust, quarterly divident
+* [VOO](http://www.etf.com/voo): Vanguard S&P 500 ETF, quarterly divident
+* [QQQ](http://www.etf.com/qqq): Invesco QQQ Trust, quarterly divident
+* [EMXC](https://www.etf.com/emxc): iShares MSCI Emerging Markets ex China ETF, quarterly
+* [VEA](http://www.etf.com/vea): Vanguard FTSE Developed Markets ETF, quarterly divident
+* [BOND](http://www.etf.com/bond): PIMCO Active Bond Exchange-Traded Fund, monthly divident
+* [MINT](http://www.etf.com/mint): PIMCO Enhanced Short Maturity Active Exchange-Traded Fund, monthly divident
 
 -----
 ### References
