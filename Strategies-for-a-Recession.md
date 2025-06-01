@@ -57,27 +57,26 @@ Schwab ETFs :
 
 Invesco ETFs
 * [SPHD](http://www.etf.com/sphd): Invesco S&P 500 High Div Low Vol ETF, monthly, focusing finance, utility, consumer non-durables sectors
-* [QQQ](http://www.etf.com/qqq): Invesco QQQ Trust, quarterly
 
 Vanguard ETFs
-* [VEA](http://www.etf.com/vea): Vanguard FTSE Developed Markets ETF, quarterly 
 * [VYM](http://www.etf.com/vym): Vanguard’s High Dividend Yield Index ETF, quarterly (o)
-* [VOO](http://www.etf.com/voo): Vanguard S&P 500 ETF, quarterly (o)
-
-PIMCO ETFs
-* [MINT](http://www.etf.com/mint): Enhanced Short Maturity Active Exchange-Traded Fund, monthly
-* [BOND](http://www.etf.com/bond): PIMCO Active Bond Exchange-Traded Fund, monthly
 
 BlackRock iShares ETFs
 * [IVV](http://www.etf.com/ivv): iShares Core S&P 500 ETF, quarterly (i)
 * [DVY](http://www.etf.com/dvy): iShares Select Dividend ETF, quarterly (o) 
 * [EMXC](https://www.etf.com/emxc): iShares MSCI Emerging Markets ex China ETF
 
-State Street Global Advisors ETFs
-* [SPY](http://www.etf.com/spy): SPDR S&P 500 ETF Trust, quarterly
-
 Global X ETFs
 * [XYLD](http://www.etf.com/xyld): Global X S&P 500 Covered Call ETF, monthly
+
+### Others ETFs:
+
+* [SPY](http://www.etf.com/spy): SPDR S&P 500 ETF Trust, quarterly
+* [VOO](http://www.etf.com/voo): Vanguard S&P 500 ETF, quarterly
+* [QQQ](http://www.etf.com/qqq): Invesco QQQ Trust, quarterly
+* [VEA](http://www.etf.com/vea): Vanguard FTSE Developed Markets ETF, quarterly 
+* [BOND](http://www.etf.com/bond): PIMCO Active Bond Exchange-Traded Fund, monthly
+* [MINT](http://www.etf.com/mint): Enhanced Short Maturity Active Exchange-Traded Fund, monthly
 
 -----
 ### References
