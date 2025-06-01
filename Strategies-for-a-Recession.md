@@ -49,8 +49,8 @@ Index of Consumer Expectations
 ### Dividend ETFs
 
 J.P. Morgan ETF : Covered Call for premiums of S&P 500
-- JEPI: [JPMorgan Equity Premium Income ETF](http://www.etf.com/jepi)
-- JEPQ: [JPMorgan Nasdaq Equity Premium Income ETF](http://www.etf.com/jepq) j
+* JEPI: [JPMorgan Equity Premium Income ETF](http://www.etf.com/jepi)
+* JEPQ: [JPMorgan Nasdaq Equity Premium Income ETF](http://www.etf.com/jepq) j
 
 S&P 500
 - SPY: [SPDR S&P 500 ETF Trust](http://www.etf.com/spy)
