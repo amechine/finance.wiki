@@ -6,7 +6,7 @@ US Bureau of Economic Analysis (BEA) releases Gross Domestic Product (GDP) data 
 
 ### Unemployment Rate
 
-US Bureau of Labor Statistics (BLS) issues real-time [unemployment data](https://www.bls.gov/) monthly. Rising unemployment is a classic sign of a recession.
+US Bureau of Labor Statistics (BLS) issues real-time [unemployment data](https://www.bls.gov/) monthly. Rising unemployment is a classic sign of a recession. Please see its trend in this [chart](https://tradingeconomics.com/united-states/unemployment-rate).
 
 ### Indexes
 
