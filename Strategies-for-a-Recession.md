@@ -1,5 +1,9 @@
 ## Recession Indicators 
 
+### Yield Curve Inversion
+
+An inverted yield curve means short-term interest rates are higher than long-term rates, i.e. short-term yields are above long-term yields. Normally investors demand higher compensation (yield) for tying up their money for longer periods. The [spread](https://fred.stlouisfed.org/series/T10Y2Y) between the 10-year and two-year Treasury yields is a popular gauge.
+
 ### GDP
 
 US Bureau of Economic Analysis (BEA) releases Gross Domestic Product (GDP) data on a quarterly basis. [GDP](https://www.bea.gov/data/gdp/gross-domestic-product) contraction often signals an economic downturn.
