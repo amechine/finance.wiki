@@ -2,11 +2,11 @@
 
 ### GDP
 
-US Bureau of Economic Analysis releases Gross Domestic Product (GDP) data on a quarterly basis. [GDP](https://www.bea.gov/data/gdp/gross-domestic-product) contraction often signals an economic downturn.
+US Bureau of Economic Analysis (BEA) releases Gross Domestic Product (GDP) data on a quarterly basis. [GDP](https://www.bea.gov/data/gdp/gross-domestic-product) contraction often signals an economic downturn.
 
 ### Unemployment Rate
 
-US Bureau of Labor Statistics issues real-time [unemployment data](https://www.bls.gov/) monthly. Rising unemployment is a classic sign of a recession.
+US Bureau of Labor Statistics (BLS) issues real-time [unemployment data](https://www.bls.gov/) monthly. Rising unemployment is a classic sign of a recession.
 
 ### Indexes
 
