@@ -12,6 +12,10 @@ Industrial production ([IP](https://fred.stlouisfed.org/series/INDPRO)) measures
 
 US Bureau of Labor Statistics (BLS) issues real-time [unemployment data](https://www.bls.gov/) monthly. Rising unemployment is a classic sign of a recession. Please see its trend in this [chart](https://tradingeconomics.com/united-states/unemployment-rate).
 
+### Consumer Spending
+
+[Consumer Spending](https://www.bea.gov/data/consumer-spending/main)
+
 ### Indexes
 
 Volatility Index (VIX)
