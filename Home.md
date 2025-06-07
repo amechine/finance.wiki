@@ -8,7 +8,7 @@ Approach for investors with no or little time in investment research
 
 Approach for investors with some time in investment research
 * Selling Options for Premium Income, like Covered Calls and Cash-Secured Puts
-* Blue Chip stocks
+* Blue-chip stocks, especially those with price over $100
 
 Approach for high risks/rewards
 * buy/sell Penny stocks (under $5) or stocks with price under $10
