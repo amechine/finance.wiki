@@ -5,10 +5,10 @@ Risk Management:
 Approach for investors with no or little time in investment research
 * [Index Funds/ETFs](https://github.com/amechine/finance/wiki/Mutual-Funds-and-ETFs#index-fundsetfs)
 * [Divident ETFs](https://github.com/amechine/finance/wiki/Strategies-for-a-Recession#dividend-etfs)
-* blue chip stocks
 
 Approach for investors with some time in investment research
 * Selling Options for Premium Income, like Covered Calls and Cash-Secured Puts
+* Blue Chip stocks
 
 Approach for high risks/rewards
 * buy/sell Penny stocks (under $5) or stocks with price under $10
