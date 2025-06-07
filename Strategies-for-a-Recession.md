@@ -1,6 +1,21 @@
 ## Recession Indicators 
 
+### GDP
+
+US Bureau of Economic Analysis releases Gross Domestic Product (GDP) data on a quarterly basis. [GDP](https://www.bea.gov/data/gdp/gross-domestic-product) contraction often signals an economic downturn.
+
+### Unemployment Rate
+
+US Bureau of Labor Statistics issues real-time [unemployment data](https://www.bls.gov/) monthly. Rising unemployment is a classic sign of a recession.
+
 ### Indexes
+
+Volatility Index (VIX)
+
+[VIX](https://www.cboe.com/tradable_products/vix/) introduced by the Chicago Board of Options Exchange (OBOE) use implied volatility of S&P 500 Index options to measure the levels of fear, stress, and risk in the stock market.
+- very volatile if VIX > 50
+- uneasy if VIX > 30
+- stable if VIX < 20
 
 Index of Consumer Sentiment
 
