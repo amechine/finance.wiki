@@ -73,6 +73,11 @@ Index of Consumer Expectations
 * COST: Costco
 * KO: Coca-Cola
 
+### Dividend Blue-Chip Stocks
+
+* IBM
+* JPM
+
 ### Dividend ETFs
 
 J.P. Morgan ETFs : covered call for premiums
