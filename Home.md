@@ -22,8 +22,8 @@ Strategies:
 
 ### Real Estate
 
-* Residential Investment
-* Real Estate Index Funds
+* [Residential Property Investment](residential-property-investment]
+* [REITs and Real Estate Index Funds](reits-and-real-estate-index-funds)
 
 ### Fix Income
 
