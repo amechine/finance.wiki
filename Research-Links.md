@@ -1,6 +1,8 @@
-[CNBC news](https://www.cnbc.com/)
+[CNBC News](https://www.cnbc.com/)
 
 [Morningstar Insights](https://www.morningstar.com/business/insights)
+
+[Ludwig Institute LISEP](https://lisep.org/)
 
 [FRED](https://fred.stlouisfed.org/)
 
