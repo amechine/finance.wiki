@@ -6,7 +6,7 @@ An inverted yield curve means short-term interest rates are higher than long-ter
 
 ### GDP
 
-US Bureau of Economic Analysis (BEA) releases Gross Domestic Product (GDP) data on a quarterly basis. [GDP](https://www.bea.gov/data/gdp/gross-domestic-product) contraction often signals an economic downturn.
+2 consecutive quarters of negative real GDP change
 
 ### Industrial production
 
