@@ -6,3 +6,5 @@ VIX is less than 20.
 
 Search for undervalued stocks
 
+Look for stocks (> $100) with big changes in price
+
