@@ -17,6 +17,7 @@ Approach for high risks/rewards
 ### Stocks, Funds and Options
 
 Strategies:
+* [Stable Market](Strategies-in-a-Stable-Market)
 * [In Recession](Strategies-for-a-Recession)
 * [Volatile Market](Strategies-in-a-Highly-Volatile-Market)
 
