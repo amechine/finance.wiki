@@ -2,6 +2,8 @@
 
 Risk Management:
 
+[Economic Indicators](Economic-Indicators)
+
 Approach for investors with no or little time in investment research
 * [Index Funds/ETFs](https://github.com/amechine/finance/wiki/Mutual-Funds-and-ETFs#index-fundsetfs)
 * [Divident ETFs](https://github.com/amechine/finance/wiki/Strategies-for-a-Recession#dividend-etfs)
