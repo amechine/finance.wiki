@@ -9,18 +9,22 @@ See [FRED Indexes](https://fred.stlouisfed.org/categories/32425)
 ### Downturn (Bear)
 
 Oversold or bottoming stocks
-- Sell put to open
+- Criteria: 1) recent insider direct buying 2) MACD < -20 3) high volatility 4) high premium
+- Approach: Sell cash secured put to open (string price = willing-to-buy price)
 
 Overbought or topping stocks
-- Buy put to open
+- Criteria: 1) recent insider direct selling 2) MACD > 80 3) low premium
+- Approach: Buy put to open
 
 ### Upturn (Bull)
 
 Overbought or topping stocks
-- Sell call to open
+- Criteria: 1) recent insider direct selling 2) MACD > 80 3) high volatility 4) high premium
+- Approach: Sell covered call to open (striking price > purchased price)
 
 Oversold or bottoming stocks
-- Buy call to open
+- Criteria: 1) recent insider direct buying 2) MACD < -20 3) low premium
+- Approach: Buy call to open
 
 -----
 ### References
