@@ -1,20 +1,20 @@
 ## Overview
 
-Risk Management:
+### Macro Analysis:
+
+World Events
+
+Policy Changes
 
 [Economic Indicators](Economic-Indicators)
 
-Approach for investors with no or little time in investment research
-* [Index Funds/ETFs](https://github.com/amechine/finance/wiki/Mutual-Funds-and-ETFs#index-fundsetfs)
-* [Divident ETFs](https://github.com/amechine/finance/wiki/Strategies-for-a-Recession#dividend-etfs)
+### Technical Analysis:
 
-Approach for investors with some time in investment research
-* Selling Options for Premium Income, like Covered Calls and Cash-Secured Puts
-* Trading blue-chip stocks, especially those with price over $100
+Demand and Supply of a stock
 
-Approach for high risks/rewards with a lot of time involved
-* Buy/Sell Penny stocks (under $5) or stocks with price under $10
-* Buy options or sell naked options for stocks with price between $10 and $100
+### Risk Management
+
+## Investments
 
 ### Stocks, Funds and Options
 
@@ -35,6 +35,21 @@ Strategies:
 * Bond or Money Market Funds
 * Fixed Annuities
 
-### References
+### Investment Approaches
+
+Approach for investors with no or little time in investment research
+* Bonds/Money Market
+* [Index Funds/ETFs](https://github.com/amechine/finance/wiki/Mutual-Funds-and-ETFs#index-fundsetfs)
+* [Divident ETFs](https://github.com/amechine/finance/wiki/Strategies-for-a-Recession#dividend-etfs)
+
+Approach for investors with some time in investment research
+* Selling Options for Premium Income, like Covered Calls and Cash-Secured Puts
+* Trading blue-chip stocks, especially those with price over $100
+
+Approach for high risks/rewards with a lot of time involved
+* Buy/Sell Penny stocks (under $5) or stocks with price under $10
+* Buy options or sell naked options for stocks with price between $10 and $100
+
+## References
 * [Glossary](Glossary)
 * [Research Links](Research-Links)
