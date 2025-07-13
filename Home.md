@@ -3,8 +3,21 @@
 ### Macro Analysis:
 
 World Events
+* International politics
 
 Policy Changes
+* Monetary policies
+* Interest rates
+
+Sector Trends
+* Financial
+* Technology
+* Energy
+* Healthcare
+* Insurance
+* Defence
+* Utilities
+* Consumer Staples
 
 [Economic Indicators](Economic-Indicators)
 
