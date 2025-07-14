@@ -12,7 +12,7 @@ Industrial production ([IP](https://fred.stlouisfed.org/series/INDPRO)) measures
 
 ### Unemployment & Inflation
 
-US Bureau of Labor Statistics (BLS) issues real-time [unemployment data](https://www.bls.gov/) monthly. Rising unemployment is a classic sign of a recession. Please see its trend in this [chart](https://tradingeconomics.com/united-states/unemployment-rate). It also publishes the inflation data via [CPI](https://www.bls.gov/cpi/).
+US Bureau of Labor Statistics (BLS) issues real-time [unemployment data](https://www.bls.gov/) monthly. Rising unemployment is a classic sign of a recession. Please see its trend in this [chart](https://tradingeconomics.com/united-states/unemployment-rate). It also publishes the inflation data via [CPI](https://www.bls.gov/cpi/) and its [trend](https://ycharts.com/indicators/us_inflation_rate).
 
 ### Consumer Spending
 
