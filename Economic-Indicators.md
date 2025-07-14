@@ -10,9 +10,9 @@ US Bureau of Economic Analysis (BEA) releases Gross Domestic Product (GDP) data 
 
 Industrial production ([IP](https://fred.stlouisfed.org/series/INDPRO)) measures the output of goods produced or mined in the U.S. A decline in industrial production suggests reduced demand and a potential recession.
 
-### Unemployment Rate
+### Unemployment Rate & Inflation
 
-US Bureau of Labor Statistics (BLS) issues real-time [unemployment data](https://www.bls.gov/) monthly. Rising unemployment is a classic sign of a recession. Please see its trend in this [chart](https://tradingeconomics.com/united-states/unemployment-rate).
+US Bureau of Labor Statistics (BLS) issues real-time [unemployment data](https://www.bls.gov/) monthly. Rising unemployment is a classic sign of a recession. Please see its trend in this [chart](https://tradingeconomics.com/united-states/unemployment-rate). It also publishes the inflation data via [CPI](https://www.bls.gov/cpi/).
 
 ### Consumer Spending
 
