@@ -4,26 +4,21 @@
 
 World Events
 * International politics
+* Wars and conflicts
 
 Policy Changes
 * Monetary policies
 * Interest rates
 
-Sector Trends
-* Financial
-* Technology
-* Energy
-* Healthcare
-* Insurance
-* Defence
-* Utilities
-* Consumer Staples
+[Sector Trends](Sectors-and-Their-Trends)
 
 [Economic Indicators](Economic-Indicators)
 
 ### Technical Analysis:
 
 Demand and Supply of a stock
+
+Rebase with each earnings
 
 ### Risk Management
 
