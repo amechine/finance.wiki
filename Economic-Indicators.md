@@ -1,6 +1,6 @@
 ### Yield Curve Inversion
 
-An inverted yield curve means short-term interest rates are higher than long-term rates, i.e. short-term yields are above long-term yields. Normally investors demand higher compensation (yield) for tying up their money for longer periods. The [spread](https://fred.stlouisfed.org/series/T10Y2Y) between the 10-year and two-year Treasury yields is a popular gauge.
+An inverted yield curve means short-term interest rates are higher than long-term rates, i.e. short-term yields are above long-term yields. Normally investors demand higher compensation (yield) for tying up their money for longer periods. The [**spread**](https://fred.stlouisfed.org/series/T10Y2Y) between the 10-year and two-year Treasury yields is a popular gauge, and **the higher, the worse**.
 
 ### GDP
 
