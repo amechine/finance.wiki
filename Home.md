@@ -21,13 +21,17 @@ Strategies:
 * [In Recession](Strategies-for-a-Recession)
 * [Volatile Market](Strategies-in-a-Highly-Volatile-Market)
 
+Trends
+* [Sector Trends](Sectors-and-Their-Trends)
+* [Seasonal Market Trends](Seasonal-market-trends)
+
 ### Fundamental Analysis
 
-[Sector Trends](Sectors-and-Their-Trends)
+Company value analysis
+* Leadership analysis
+* Revenue & cash flow
 
 ### Technical Analysis
-
-[Seasonal Market Trends](Seasonal-market-trends)
 
 Demand and Supply of a stock
 
