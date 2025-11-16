@@ -3,18 +3,29 @@
 ### Macro Analysis:
 
 World Events
-* International politics
 * Wars and conflicts
+* International politics change
+* World trade regrouping
 
 Policy Changes
 * Monetary policies
 * Interest rates
 
+US Economy
+* [Economic Indicators](Economic-Indicators)
+
+## Stocks, Funds and Options
+
+Strategies:
+* [Stable Market](Strategies-in-a-Stable-Market)
+* [In Recession](Strategies-for-a-Recession)
+* [Volatile Market](Strategies-in-a-Highly-Volatile-Market)
+
+### Fundamental Analysis
+
 [Sector Trends](Sectors-and-Their-Trends)
 
-[Economic Indicators](Economic-Indicators)
-
-### Technical Analysis:
+### Technical Analysis
 
 Demand and Supply of a stock
 
@@ -22,28 +33,31 @@ Rebase with each earnings
 
 ### Risk Management
 
-## Investments
+Seasonal Market Trends
 
-### Stocks, Funds and Options
+* Late year effects
+> tax-loss selling, particularly for small-cap stocks
+* January effect
+> re-invest/re-balancing in the early year period
+* Summer effect: 
+> Vacation season: from May to September
+> Holidays: Independence Day, Labor Day
+> Start of tax-loss selling in September
 
-Strategies:
-* [Stable Market](Strategies-in-a-Stable-Market)
-* [In Recession](Strategies-for-a-Recession)
-* [Volatile Market](Strategies-in-a-Highly-Volatile-Market)
 
-### Real Estate
+## Real Estate
 
 * [Residential Property Investment](residential-property-investment)
 * [REITs and Real Estate Index Funds](reits-and-real-estate-index-funds)
 
-### Fix Income
+## Fix Income
 
 * Bonds
 * CDs
 * Bond or Money Market Funds
 * Fixed Annuities
 
-### Investment Approaches
+## Investment Approaches
 
 Approach for investors with no or little time in investment research
 * Bonds/Money Market
