@@ -27,13 +27,14 @@ Strategies:
 
 ### Technical Analysis
 
+[Seasonal Market Trends](Seasonal-market-trends)
+
 Demand and Supply of a stock
 
 Rebase with each earnings
 
 ### Risk Management
 
-[Seasonal Market Trends](Seasonal-market-trends)
 
 ## Real Estate
 
