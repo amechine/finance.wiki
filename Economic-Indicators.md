@@ -18,6 +18,9 @@ US Bureau of Labor Statistics (BLS) issues real-time [unemployment data](https:/
 
 [Consumer Spending](https://www.bea.gov/data/consumer-spending/main) also known as Personal Consumption Expenditures (PCE), measures the total amount of goods and services purchased by individuals in the US. It is a major component of the US GDP, making up a significant portion of overall economic activity. 
 
+### Personal Saving Rate
+[Personal Saving Rate](https://fred.stlouisfed.org/series/PSAVERT) measures individual households' savings after taxes and spending.
+
 ### Indexes
 
 Volatility Index (VIX)
