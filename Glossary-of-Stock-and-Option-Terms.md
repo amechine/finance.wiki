@@ -84,6 +84,8 @@ A metric that measures the rate of change of an option's delta, which is the sen
 ### Theta
 
 The rate at which an option's price is expected to decrease as time passes.
+- The Theta decay will happen dramatically under 30 days to expiration
+- consider to sell between 45 to 30 days to expiration
 
 ### Vega
 
