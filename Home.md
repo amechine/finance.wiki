@@ -62,12 +62,12 @@ Approach for investors with no or little time in investment research
 * [Divident ETFs](https://github.com/amechine/finance/wiki/Strategies-for-a-Recession#dividend-etfs)
 
 Approach for investors with some time in investment research
-* [Option selling](https://github.com/amechine/finance/wiki/Option-Trading)
+* [Option selling](https://github.com/amechine/finance/wiki/Option-Trading#sell-to-open)
 * Trading blue-chip stocks, especially those with price over $100
 
 Approach for high risks/rewards with a lot of time involved
 * Buy/Sell Penny stocks (under $5) or stocks with price under $10
-* Buy options or sell naked options for stocks with price between $10 and $100
+* [Buy options](https://github.com/amechine/finance/wiki/Option-Trading#buy-to-open) or sell naked options for stocks with price between $10 and $100
 
 ## References
 * [Glossary](Glossary)
