@@ -62,7 +62,7 @@ Approach for investors with no or little time in investment research
 * [Divident ETFs](https://github.com/amechine/finance/wiki/Strategies-for-a-Recession#dividend-etfs)
 
 Approach for investors with some time in investment research
-* Selling Options for Premium Income, like Covered Calls and Cash-Secured Puts
+* [Option selling](https://github.com/amechine/finance/wiki/Option-Trading)
 * Trading blue-chip stocks, especially those with price over $100
 
 Approach for high risks/rewards with a lot of time involved
