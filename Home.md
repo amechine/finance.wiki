@@ -5,7 +5,7 @@
 World Events
 * Wars and conflicts
 * International politics change
-* World trade regrouping
+* World trade regrouping (Global -> Regional)
 
 Policy Changes
 * Monetary policies
@@ -36,6 +36,8 @@ Company value analysis
 Demand and Supply of a stock
 
 Rebase with each earnings
+
+Candlestick chart reading
 
 ### Risk Management
 
