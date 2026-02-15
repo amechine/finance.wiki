@@ -57,8 +57,7 @@ Price/Earning Ratio: the ratio of a company’s share price to the company’s e
 
 Price/Earnings-to-Growth = PE ratio / earning growth rate
 
-< 1 : undervalued
-> 1 : overvalued
+< 1 : undervalued; > 1 : overvalued
 
 ### P/S
 
