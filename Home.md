@@ -39,13 +39,14 @@ Rebase with each earnings
 
 Candlestick chart reading
 
-### Risk Management
+### [Risk Management](https://github.com/amechine/finance/wiki/Risk-Management)
 
 
 ## Real Estate
 
-* [Residential Property Investment](residential-property-investment)
-* [REITs and Real Estate Index Funds](reits-and-real-estate-index-funds)
+[Residential Property Investment](residential-property-investment)
+
+[REITs and Real Estate Index Funds](reits-and-real-estate-index-funds)
 
 ## Fix Income
 
