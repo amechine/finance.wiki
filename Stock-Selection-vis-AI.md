@@ -14,5 +14,5 @@
 
 ## References
 
-* https://www.nasdaq.com/market-activity/stocks/crm/insider-activity
-* https://www.barchart.com/stocks/quotes/crm/insider-trades
+* https://www.nasdaq.com/market-activity/stocks/crm/insider-activity {:target="_blank"}
+* https://www.barchart.com/stocks/quotes/crm/insider-trades {:target="_blank"}
