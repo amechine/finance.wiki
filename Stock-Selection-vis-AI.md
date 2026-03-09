@@ -2,7 +2,7 @@
 
 ### Leadership
 
-### Index Inclusion
+### Index Inclusions
 
 ### Dividents
 
