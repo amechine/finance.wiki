@@ -30,6 +30,11 @@ Sell to close it when
 
 ## References
 
-### Maths background
+### Theory background
 * [Black–Scholes Model](https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model)
 * [Bachelier Model](https://en.wikipedia.org/wiki/Bachelier_model)
+
+### Opinions
+* https://medium.com/@tradingjusticepodcast/welcome-to-extremistan-ii-15-rules-on-how-to-survive-and-be-successful-in-the-stock-market-46011ebca1ff
+* https://rationalwiki.org/wiki/Black_swan
+* https://people.wou.edu/~shawd/mediocristan--extremistan.html
