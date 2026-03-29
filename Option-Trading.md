@@ -31,4 +31,5 @@ Sell to close it when
 ## References
 
 ### Maths background
+* [Black–Scholes Model](https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model)
 * [Bachelier Model](https://en.wikipedia.org/wiki/Bachelier_model)
