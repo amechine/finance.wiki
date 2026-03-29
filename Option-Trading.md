@@ -26,3 +26,9 @@ Sell to close it when
 - profit reaches 100% immediately
 - profit 50% taking if possible
 - exit when -50% 
+
+
+## References
+
+### Maths background
+* [Bachelier Model](https://en.wikipedia.org/wiki/Bachelier_model)
