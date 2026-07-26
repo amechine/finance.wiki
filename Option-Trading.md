@@ -10,6 +10,13 @@ Buy to close it when
 - option price reaches 20% in the first half
 - option price reaches 10% in the second half
 
+Rolling to avoid exercise
+- like credit spread
+
+Exercise
+- for the opposite approach
+
+
 ## Buy to Open
 
 ### Buy call
