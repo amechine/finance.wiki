@@ -11,7 +11,7 @@
 - option price reaches 10% in the second half
 
 2) Rolling to avoid exercise
-- like the reverse calendar spread with profits
+- like the reverse calendar spread for profits
 
 3) Exercise
 - for the opposite approach
