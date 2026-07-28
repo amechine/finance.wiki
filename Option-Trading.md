@@ -1,6 +1,10 @@
 ## Sell to Open
 
-### Sell covered call
+### Sell covered calls
+
+* Stock selection
+- high quality with low volatility and a neutral-to-mildly-bullish outlook
+- like blue-chip and/or high-dividend stocks
 
 ### Sell cash-secured put
 
