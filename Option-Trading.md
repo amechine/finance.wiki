@@ -2,7 +2,7 @@
 
 ### Sell covered calls
 
-* Stock selection
+Stock selection
 - high quality with low volatility and a neutral-to-mildly-bullish outlook
 - like blue-chip and/or high-dividend stocks
 
