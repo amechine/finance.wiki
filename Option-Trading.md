@@ -6,7 +6,15 @@ Stock selection
 - high quality with low volatility and a neutral-to-mildly-bullish outlook
 - like blue-chip and/or high-dividend stocks
 
-### Sell cash-secured put
+Avoid early assignment for itm calls
+- roll position 1-2 days BEFORE ex-dividend 
+- roll position a few days before expiration
+
+### Sell cash-secured puts
+
+Avoid early assignment for itm puts
+- not as common as covered calls due to dividends
+- for rolling, do not wait to the last day
 
 ### Exit Strategy
 
