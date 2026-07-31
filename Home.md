@@ -31,7 +31,7 @@ Company value analysis
 * Leadership analysis
 * Revenue & cash flow
 
-### Technical Analysis
+### [Technical Analysis](technical-analysis)
 
 Demand and Supply of a stock
 
