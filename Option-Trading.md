@@ -1,33 +1,35 @@
 ## Sell to Open
 
-### Sell covered calls
+### Stock selection
 
-Stock selection
-- high quality with low volatility and a neutral-to-mildly-bullish outlook
-- like blue-chip and/or high-dividend stocks
+- high quality, willing to own for a long time
+- fair volatility
+- neutral-to-mildly-bullish outlook
+- eg. blue-chip and/or high-dividend stocks
+
+### Sell cash-secured puts
+
+Avoid assignment for ITM puts
+- for rollover, do not wait to the last day
+
+### Sell covered calls
 
 Avoid early assignment for itm calls
 - roll position 1-2 days BEFORE ex-dividend 
 - roll position a few days before expiration
-
-### Sell cash-secured puts
-
-Avoid early assignment for itm puts
-- not as common as covered calls due to dividends
-- for rolling, do not wait to the last day
+- call assignment more common due to dividends date
 
 ### Exit Strategy
 
-1) Buy to close it when
+1) Buy to close it to have more time for next action
 - option price reaches 20% in the first half
 - option price reaches 10% in the second half
 
-2) Rolling to avoid exercise
+2) Rollover to avoid assignment
 - like the reverse calendar spread for profits
 
-3) Exercise
-- for the opposite approach
-
+3) Get assigned for the wheel strategy
+- consistent income
 
 ## Buy to Open
 
