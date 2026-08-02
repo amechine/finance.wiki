@@ -1,11 +1,15 @@
 ## Sell to Open
 
-### Stock selection
+### Stock consideration
 
 - high quality, willing to own for a long time
 - fair volatility
 - neutral-to-mildly-bullish outlook
 - eg. blue-chip and/or high-dividend stocks
+
+### Time consideration
+
+- 1 ~ 2 months
 
 ### Sell cash-secured puts
 
@@ -33,13 +37,18 @@ Avoid early assignment for itm calls
 
 ## Buy to Open
 
+### Stock consideration
+
+- growth stocks for calls
+- hedging for puts
+
+### Time consideration
+
+- Long-period, over 1 year, to avoid time value decaying
+
 ### Buy call
 
 ### Buy put
-
-But put as hedging 
-
-Be careful with time decaying
 
 ### Exit Strategy
 
