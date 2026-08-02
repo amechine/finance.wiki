@@ -46,7 +46,7 @@ Avoid early assignment for itm calls
 
 - Long-period, over 1 year, like LEAPs
 - avoid time decay
-- ITM
+- normally ITM, 0 ~ 2 and the premium <= $2 (totally $5)
 
 ### Buy call
 
@@ -55,9 +55,9 @@ Avoid early assignment for itm calls
 ### Exit Strategy
 
 Sell to close it when
-- profit reaches 100% immediately
-- profit 50% taking if possible
-- exit when -50% 
+- profit reaches 70 ~ 100% immediately
+- exit when -50% immediately
+- normally no second chance
 
 
 ## References
