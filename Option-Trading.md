@@ -46,7 +46,7 @@ Avoid early assignment for itm calls
 
 - Long-period, over 1 year, like LEAPs
 - avoid time decay
-- normally ITM, 0 ~ 2 and the premium <= $2 (totally $5)
+- normally ITM, intrinsic value of 0 ~ 3 and the premium <= $3, totally sum (intrinsic + premium) within $5
 
 ### Buy call
 
