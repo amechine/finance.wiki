@@ -44,7 +44,7 @@ Avoid early assignment for itm calls
 
 ### Time consideration
 
-- Long-period, over 1 year, like LEAPs
+- Long-period, at least 6 months, normally over 1 year, like LEAPs
 - avoid time decay
 - normally ITM, intrinsic value of 0 ~ 3 and the premium <= $3, totally sum (intrinsic + premium) within $5
 
