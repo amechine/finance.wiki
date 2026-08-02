@@ -44,7 +44,9 @@ Avoid early assignment for itm calls
 
 ### Time consideration
 
-- Long-period, over 1 year, to avoid time value decaying
+- Long-period, over 1 year, like LEAPs
+- avoid time decay
+- ITM
 
 ### Buy call
 
