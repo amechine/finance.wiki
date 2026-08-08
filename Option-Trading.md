@@ -5,12 +5,7 @@
 Avoid assignment for ITM puts
 - for rollover, do not wait to the last day
 
-### Sell covered calls
-
-Avoid early assignment for itm calls
-- roll position 1-2 days BEFORE ex-dividend 
-- roll position a few days before expiration
-- call assignment more common due to dividends date
+### [Selling calls](selling_calls)
 
 ### Exit Strategy
 
