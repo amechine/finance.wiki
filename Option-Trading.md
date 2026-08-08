@@ -1,16 +1,5 @@
 ## Sell to Open
 
-### Stock consideration
-
-- high quality, willing to own for a long time
-- fair volatility
-- neutral-to-mildly-bullish outlook
-- eg. blue-chip and/or high-dividend stocks
-
-### Time consideration
-
-- 1 ~ 2 months
-
 ### Sell cash-secured puts
 
 Avoid assignment for ITM puts
