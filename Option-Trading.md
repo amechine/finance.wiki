@@ -1,9 +1,6 @@
 ## Sell to Open
 
-### Sell cash-secured puts
-
-Avoid assignment for ITM puts
-- for rollover, do not wait to the last day
+### [Selling puts](selling-puts)
 
 ### [Selling calls](selling-calls)
 
