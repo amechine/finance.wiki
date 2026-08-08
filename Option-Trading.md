@@ -5,7 +5,7 @@
 Avoid assignment for ITM puts
 - for rollover, do not wait to the last day
 
-### [Selling calls](selling_calls)
+### [Selling calls](selling-calls)
 
 ### Exit Strategy
 
