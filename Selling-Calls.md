@@ -26,4 +26,9 @@ Obtain the targeted stock
 
 ### Close
 
+Avoid early assignment for ITM calls
+- roll position 1-2 days BEFORE ex-dividend 
+- roll position a few days before expiration
+- call assignment more common due to dividends date
+
 ## References
