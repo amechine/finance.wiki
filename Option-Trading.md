@@ -4,18 +4,6 @@
 
 ### [Selling calls](selling-calls)
 
-### Exit Strategy
-
-1) Buy to close it to have more time for next action
-- option price reaches 20% in the first half
-- option price reaches 10% in the second half
-
-2) Rollover to avoid assignment
-- like the reverse calendar spread for profits
-
-3) Get assigned for the wheel strategy
-- consistent income
-
 ## Buy to Open
 
 ### Stock consideration
