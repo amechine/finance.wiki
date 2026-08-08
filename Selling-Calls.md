@@ -2,9 +2,17 @@
 
 ### Criteria
 
+- high quality, willing to own for a long time
+- fair volatility
+- neutral-to-mildly-bullish outlook
+- eg. blue-chip and/or high-dividend stocks
+
 ## Operations
 
 ### Open
+
+#### Time consideration
+- 1 ~ 2 months
 
 #### Covered call selling
 
