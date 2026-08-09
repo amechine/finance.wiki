@@ -6,20 +6,26 @@
 
 ## Buy to Open
 
-### Stock consideration
+### Buy call
 
+#### Stock consideration
+
+- expect to rise
 - growth stocks for calls
 - hedging for puts
 
-### Time consideration
+#### Time consideration
 
 - Long-period, at least 6 months, normally over 1 year, like LEAPs
 - avoid time decay
 - normally ITM, intrinsic value of 0 ~ 3 and the premium <= $3, totally sum (intrinsic + premium) within $5
+- DITM with 90% Delta
 
-### Buy call
+
 
 ### Buy put
+
+Only when in the depression with big fall
 
 ### Exit Strategy
 
