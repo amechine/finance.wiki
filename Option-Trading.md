@@ -1,5 +1,9 @@
 ## Sell to Open
 
+### Overview
+
+Rising interest rates increase call option premiums and decrease put option premiums, besides well known volatility and time.
+
 ### [Selling puts](selling-puts)
 
 ### [Selling calls](selling-calls)
