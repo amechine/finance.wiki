@@ -1,5 +1,17 @@
-## Financial
 ## Information Technology
+
+### Enterprise Software
+
+List of top leaders:
+- Microsoft Corporation (MSFT)
+- Oracle Corporation (ORCL)
+- Salesforce, Inc. (CRM)
+- ServiceNow, Inc. (NOW)
+
+Specialized & High-growth
+- Palantir Technologies Inc. (PLTR)
+- Workday, Inc. (WDAY)
+- Snowflake Inc. (SNOW)
 
 ### Semiconductor
 
@@ -8,11 +20,6 @@ Highly cyclical sector and serves as the foundational hardware layer for the bro
 ETFs
 * [SOXX](https://www.ishares.com/us/products/239705/ishares-phlx-semiconductor-etf)
 * [SMH](https://www.vaneck.com/us/en/investments/semiconductor-etf-smh/overview/)
-
-AI impact
-
-
-## Energy
 
 ## Healthcare
 
@@ -45,8 +52,19 @@ List of top leaders:
 - Relay Therapeutics, Inc. (RLAY)
 - AbCellera Biologics (ABSI)
 - Ginkgo Bioworks (DNA)
+
 ## Insurance
+
 ## Defence
+
 ## Utilities
+
 ## Consumer Staples
+
+## Financial
+
+## Energy
+
+AI impact
+
 
