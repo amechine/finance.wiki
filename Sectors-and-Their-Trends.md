@@ -17,7 +17,10 @@ Telecommunications & Enterprise Networking
 - Cisco Systems, Inc. (CSCO)
 - Fortinet, Inc. (FTNT)
 - Palo Alto Networks, Inc. (PANW)
+- Verizon Communications Inc. (VZ)
 - AT&T Inc. (T)
+- T-Mobile US, Inc. (TMUS)
+- Comcast Corporation (CMCSA)
 - Lumen Technologies, Inc. (LUMN)
 
 ### Semiconductor
