@@ -13,6 +13,13 @@ Specialized & High-growth
 - Workday, Inc. (WDAY)
 - Snowflake Inc. (SNOW)
 
+Telecommunications & Enterprise Networking
+- Cisco Systems, Inc. (CSCO)
+- Fortinet, Inc. (FTNT)
+- Palo Alto Networks, Inc. (PANW)
+- AT&T Inc. (T)
+- Lumen Technologies, Inc. (LUMN)
+
 ### Semiconductor
 
 Highly cyclical sector and serves as the foundational hardware layer for the broader technology, automotive, and industrial markets.
