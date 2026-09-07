@@ -1,3 +1,9 @@
+## Overview
+
+High tech company stocks normally follow the 5 phases of [Gartner Hype Cycle](https://www.gartner.com/en/research/methodologies/gartner-hype-cycle) and the first and third phases could be a good time for investing.
+
+## Sub Sectors
+
 ### Enterprise Software
 
 List of top leaders:
