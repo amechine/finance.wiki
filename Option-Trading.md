@@ -43,6 +43,10 @@ Sell to close it when
 
 ## References
 
+### Dashboard
+
+* [Volatility](https://flashalpha.com/tools/volatility-dashboard)
+
 ### Theory background
 * [Black–Scholes Model](https://en.wikipedia.org/wiki/Black%E2%80%93Scholes_model)
 * [Bachelier Model](https://en.wikipedia.org/wiki/Bachelier_model)
