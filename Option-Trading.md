@@ -2,6 +2,8 @@
 
 ### Overview
 
+Implied volatility (IV) of the option market is historically over-stated/over-priced, so selling normally has edge over buying.
+
 Rising interest rates increase call option premiums and decrease put option premiums, besides well known volatility and time.
 
 ### [Selling puts](selling-puts)
