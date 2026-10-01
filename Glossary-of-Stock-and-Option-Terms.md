@@ -77,23 +77,23 @@ Relative Strength Index: a momentum indicator that measures the speed and magnit
 
 ## Options
 
-### Delta
+### Delta ： price sensitivity
 
 A metric that measures how much an option's price is expected to change for every $1 change in the price of the underlying stock.
 - call: between 0 and 1
 - put: between 0 and -1
 
-### Gamma
+### Gamma : Delta's speed
 
 A metric that measures the rate of change of an option's delta, which is the sensitivity of the option's price to changes in the underlying stock price
 
-### Theta
+### Theta : Time decay
 
 The rate at which an option's price is expected to decrease as time passes.
 - The Theta decay will happen dramatically under 30 days to expiration
 - consider to sell between 45 to 30 days to expiration
 
-### Vega
+### Vega : IV sensitivity
 
 A metric that measures an option's sensitivity to changes in the implied volatility of the underlying stock
 
