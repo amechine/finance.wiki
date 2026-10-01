@@ -80,8 +80,8 @@ Relative Strength Index: a momentum indicator that measures the speed and magnit
 ### Delta ： price sensitivity
 
 A metric that measures how much an option's price is expected to change for every $1 change in the price of the underlying stock.
-- call: between 0 and 1
-- put: between 0 and -1
+- call: between 0 and 1, it moves with the stock
+- put: between 0 and -1, it moves against the stock
 
 ### Gamma : Delta's speed
 
