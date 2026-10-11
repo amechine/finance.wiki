@@ -6,6 +6,12 @@
 
 ### Dividents
 
+### Financial Statements
+
+Factors:
+* Earning Smoothing
+* Capital Gearing
+
 ## Shareholders
 
 ### insider trading
