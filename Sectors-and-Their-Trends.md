@@ -1,6 +1,6 @@
-## [Information Technology](sector-information-technology)
+## [Information Technology](Sector:-Information-Technology)
 
-## [Healthcare](sector-healthcare)
+## [Healthcare](sector:-healthcare)
 
 ## Insurance
 
