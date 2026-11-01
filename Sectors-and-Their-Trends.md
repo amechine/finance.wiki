@@ -1,6 +1,6 @@
-## [Information Technology](Sector:-Information-Technology)
+## [Information Technology](https://github.com/amechine/finance/wiki/Sector:-Information-Technology)
 
-## [Healthcare](sector:-healthcare)
+## [Healthcare](https://github.com/amechine/finance/wiki/sector:-healthcare)
 
 ## Insurance
 
