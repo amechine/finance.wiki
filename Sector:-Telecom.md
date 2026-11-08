@@ -10,6 +10,15 @@ Telecommunications is the second toughest sector which suffers extreme levels of
 
 * It also leads to high customer churn due to expectation of low prices & high reliability and service/support frustration.
 
+### Stocks
+
+- Verizon Communications Inc. (VZ)
+- AT&T Inc. (T)
+- T-Mobile US, Inc. (TMUS)
+- Comcast Corporation (CMCSA)
+- Lumen Technologies, Inc. (LUMN)
+
+
 ### Strategy
 
 Focus on top best company stocks as a defensive income (dividend) strategy.
