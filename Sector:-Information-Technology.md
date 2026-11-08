@@ -1,8 +1,8 @@
 ## Overview
 
-High tech company stocks normally follow the 5 phases of [Gartner Hype Cycle](https://www.gartner.com/en/research/methodologies/gartner-hype-cycle) and the first and third phases could be a good time for investing.
+It is the most treacherous sector. Roy Amara says "We tend to overestimate the effect of a technology in the short run and underestimate the effect in the long run."
 
-"We tend to overestimate the effect of a technology in the short run and underestimate the effect in the long run." - Roy Amara
+High tech company stocks normally follow the 5 phases of [Gartner Hype Cycle](https://www.gartner.com/en/research/methodologies/gartner-hype-cycle) and the first and third phases could be a good time for investing.
 
 ## Sub Sectors
 
