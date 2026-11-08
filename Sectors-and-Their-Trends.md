@@ -1,6 +1,6 @@
 ## [Information Technology](https://github.com/amechine/finance/wiki/Sector:-Information-Technology)
 
-## [Telecom](https://github.com/amechine/finance/wiki/sector:-telecom)
+## [Telco - Telecom](https://github.com/amechine/finance/wiki/Sector:-Telco-%E2%80%90-Telecom)
 
 ## [Healthcare](https://github.com/amechine/finance/wiki/sector:-healthcare)
 
