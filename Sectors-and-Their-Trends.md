@@ -2,9 +2,9 @@
 
 ## [Healthcare](https://github.com/amechine/finance/wiki/sector:-healthcare)
 
-## Insurance
+## [Industrials](https://github.com/amechine/finance/wiki/sector:-industrials)
 
-## Defence
+### Defence
 
 ## Utilities
 
@@ -12,7 +12,13 @@
 
 ## Financial
 
+### Insurance
+
 ## Energy
+
+## [Telecom](https://github.com/amechine/finance/wiki/sector:-telecom)
+
+
 
 AI impact
 
