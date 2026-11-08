@@ -12,7 +12,7 @@ Telecommunications is the second toughest sector which suffers extreme levels of
 
 ### Strategy
 
-Focus on top best company stocks as a defensive income (divident) strategy.
+Focus on top best company stocks as a defensive income (dividend) strategy.
 
 Rising interest rates can make safer fixed-income bonds more attractive than telco dividends, putting downward pressure on share prices.
 
