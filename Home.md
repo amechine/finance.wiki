@@ -1,5 +1,14 @@
 ## Overview
 
+### Market-Cap Tiers
+
+* Mega-cap: Generally $200 billion+
+* Large-cap: Typically $10 billion to $200 billion
+* Mid-cap: Often $2 billion to $10 billion
+* Small-cap: Usually $250 million–$300 million to $2 billion
+* Micro-cap: Typically under $250 million–$300 million
+* Nano-cap: Generally under $50 million
+
 ### Macro Analysis:
 
 World Events
