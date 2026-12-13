@@ -30,6 +30,7 @@ Trends
 Company value analysis
 * Leadership analysis
 * Revenue & cash flow
+* Priced incorrectly
 
 ### [Technical Analysis](technical-analysis)
 
